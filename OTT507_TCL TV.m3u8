@@ -11,9 +11,9 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:0,04- 04 REPRETEL 4  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a02p
-#EXTINF:0,05- COLOSAL  🇨🇷
+#EXTINF:0,05- Super Cable  🇨🇷
 #EXTGRP:COSTA RICA
-http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/chunklist_w2104890955.m3u8
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:0,06- 06 Repretel 6  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a02o
@@ -32,9 +32,9 @@ https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
 #EXTINF:0,11- 11 REPRETEL 11  🇨🇷
 #EXTGRP:COSTA RICA
 http://190.61.101.11:7050/play/a07n
-#EXTINF:0,12- Super Cable  🇨🇷
+#EXTINF:0,12- COLOSAL  🇨🇷
 #EXTGRP:COSTA RICA
-http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/chunklist_w2104890955.m3u8
 #EXTINF:0,13- 13 SINART 13  🇨🇷
 #EXTGRP:COSTA RICA
 http://181.119.177.253:8000/play/a00o
