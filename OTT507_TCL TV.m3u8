@@ -22,7 +22,7 @@ http://45.163.139.42:8000/play/a02o
 http://45.163.139.42:8000/play/a02k
 #EXTINF:0,08- 08 MULTIMEDIOS 8  🇨🇷
 #EXTGRP:COSTA RICA
-http://45.5.116.228:8000/play/a04p
+https://5f1af61612fb5.streamlock.net/genteopa/smil:genteopa.smil/chunklist_w595376251_b3628000.m3u8
 #EXTINF:0,09- PUNTO  9TV  🇨🇷
 #EXTGRP:COSTA RICA
 https://acceso.mediosdecostarica.com:3569/live/punto9tvlive.m3u8
@@ -113,9 +113,9 @@ https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/chunklist_w151935119.
 #EXTINF:0,38- 38 OPA  🇨🇷
 #EXTGRP:COSTA RICA
 https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/chunklist_w1069700166.m3u8
-#EXTINF:0,39- TV +  🇨🇷
+#EXTINF:0,39- RETROTV 🇨🇷
 #EXTGRP:COSTA RICA
-https://k20.usastreams.com:8081/tvplus/tracks-v1a1/mono.m3u8
+https://stream.enlineatv.net/hls/retrotv/2_1/index.m3u8
 #EXTINF:0,40- TV NORTE  🇨🇷
 #EXTGRP:COSTA RICA
 https://videohd.live:19360/8076/8076.m3u8
@@ -473,12 +473,6 @@ http://181.119.177.253:8000/play/a00z
 #EXTINF:0,42- HBO2
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a00y
-#EXTINF:0,43- KANAL D
-#EXTGRP:CINE SERIES
-http://181.78.8.199:8000/play/a083
-#EXTINF:0,44- Kanal D
-#EXTGRP:CINE SERIES
-http://181.78.8.199:8000/play/a0c6
 #EXTINF:0,45- LIFETIME
 #EXTGRP:CINE SERIES
 http://181.78.8.199:8000/play/a0ai
@@ -487,7 +481,7 @@ http://181.78.8.199:8000/play/a0ai
 http://45.5.117.188:8000/play/a03g
 #EXTINF:0,47- Mega Cine TV
 #EXTGRP:CINE SERIES
-https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+https://edge.essastream.com/megacinetv/tracks-v1a1/mono.m3u8
 #EXTINF:0,48- MULTIPREMIER
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a04q
@@ -569,6 +563,59 @@ http://181.78.14.26:4000/play/a03d
 #EXTINF:0,74- WB TV
 #EXTGRP:CINE SERIES
 http://181.78.8.199:8000/play/a0cb
+#EXTINF:0,75- ENT CLASSICS
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,76- ENT COMEDY
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,77- ENT MOVIES
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,78- ENT DRAMA
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,79- ENT EXTREME
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,80- ENT LIFE
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,81- ENT Family
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,82- ENT Family
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,83- ENT Family
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,84- EL CHAVO DEL OCHO 24/7
+#EXTGRP:CINE SERIES
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,85- EL CHAVO ANIMADO
+#EXTGRP:CINE SERIES
+https://hls.chiletvapp.com/elchavo/stream.m3u8
+#EXTINF:0,86- PELICULAS MCU
+#EXTGRP:CINE SERIES
+https://183.giatvcdn.com/ssh101/ssh101/imcu/chunks.m3u8
+#EXTINF:0,87- EL Pinguino TV
+#EXTGRP:CINE SERIES
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/pinguinotv/livestream2/chunks.m3u8
+#EXTINF:0,88- opinion Sur Cine
+#EXTGRP:CINE SERIES
+https://mediagruptv.stream:8081/opinionsur/tracks-v1a1/mono.m3u8
+#EXTINF:0,89- PELIKIDS
+#EXTGRP:CINE SERIES
+https://183.giatvcdn.com/ssh101/ssh101/monitvhd/chunks.m3u8
+#EXTINF:0,90- Recuerdos Retro Radio
+#EXTGRP:CINE SERIES
+https://panel.tvstream.cl:1936/8034/8034/chunklist_w86872596.m3u8?ChileTv
+#EXTINF:0,91- Tom y Jerry 1940 - 2007 - 24/7
+#EXTGRP:CINE SERIES
+https://hls.chiletvapp.com/tomyjerry/stream.m3u8
+#EXTINF:0,92- Tom y Jerry 1940 - 2007 - 24/7
+#EXTGRP:CINE SERIES
 #EXTINF:0,01- Animal Planet
 #EXTGRP:ENTRETENIMIENTO
 http://181.78.8.199:8000/play/a0by
