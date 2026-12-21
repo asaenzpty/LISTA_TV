@@ -113,6 +113,9 @@ http://181.78.14.26:4000/play/a03n
 #EXTINF:0,AMC
 #EXTGRP:CINE SERIES
 http://190.60.59.67:8000/play/a093
+#EXTINF:0,AMCenEspanol
+#EXTGRP:CINE SERIES
+https://amc-amcespanol-1-us.vizio.wurl.tv/4300.m3u8
 #EXTINF:0,AMCSERIES
 #EXTGRP:CINE SERIES
 http://190.60.59.67:8000/play/a0i0
@@ -122,6 +125,9 @@ http://181.78.14.26:4000/play/a07c
 #EXTINF:0,BombiTV
 #EXTGRP:CINE SERIES
 https://tv.arkeo.cl:1936/bombitv/bombitv/chunklist_w1191940657.m3u8
+#EXTINF:0,BOMCINE
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/bomcine/hls/index.m3u8
 #EXTINF:0,CANALCLARO
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a00v
@@ -131,6 +137,9 @@ https://videostream.chileservidores.com:8081/latina/tracks-v1a1/mono.m3u8
 #EXTINF:0,CentralTV
 #EXTGRP:CINE SERIES
 https://freya.mivideo.pro/centraltv/tracks-v1a1/mono.m3u8?ChileTv
+#EXTINF:0,CINDIETV
+#EXTGRP:CINE SERIES
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099958.m3u8
 #EXTINF:0,CINECANAL
 #EXTGRP:CINE SERIES
 http://181.78.8.199:8000/play/a0bz
@@ -149,6 +158,9 @@ http://181.119.177.253:8000/play/a04r
 #EXTINF:0,CINEMAX
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a0ei
+#EXTINF:0,CINEMAX
+#EXTGRP:CINE SERIES
+https://cdnbarinas.tvzamora.com/cinemax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,CINEMEXICANO
 #EXTGRP:CINE SERIES
 http://45.5.117.57:8999/play/a0i3
@@ -275,6 +287,9 @@ http://190.60.59.67:8000/play/a0f6
 #EXTINF:0,HBOXTREME
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a011
+#EXTINF:0,HBOXTREME
+#EXTGRP:CINE SERIES
+https://cdnbarinas.tvzamora.com/hboxtreme/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,LaGranjaTv
 #EXTGRP:CINE SERIES
 https://edge-us-2.xtreamcast.co/xc-segment-relay/8126/medialist_7582170289794468464_hls.m3u8
@@ -293,6 +308,9 @@ http://181.119.177.253:8000/play/a04q
 #EXTINF:0,MultivoxAccion
 #EXTGRP:CINE SERIES
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:0,MyTimeMovieNetwork(Spain)
+#EXTGRP:CINE SERIES
+https://appletree-mytimespain-rakuten.amagi.tv/480p/index.m3u8
 #EXTINF:0,OpinionSurCine
 #EXTGRP:CINE SERIES
 https://mediagruptv.stream:8081/opinionsur/tracks-v1a1/mono.m3u8
@@ -305,6 +323,9 @@ https://183.giatvcdn.com/ssh101/ssh101/imcu/chunks.m3u8
 #EXTINF:0,PELIKIDS
 #EXTGRP:CINE SERIES
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/chunks.m3u8
+#EXTINF:0,PopcornCentral
+#EXTGRP:CINE SERIES
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc_1080.m3u8
 #EXTINF:0,SONYCHANNEL
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a03z
@@ -317,6 +338,12 @@ https://d1hcj42s7cseno.cloudfront.net/playlist.m3u8
 #EXTINF:0,SPACE
 #EXTGRP:CINE SERIES
 http://181.78.14.26:4000/play/a01d
+#EXTINF:0,SQUIRREL
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:0,SQUIRREL2
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/index.m3u8
 #EXTINF:0,STAR 7
 #EXTGRP:CINE SERIES
 http://45.5.117.188:8000/play/a06i
@@ -332,6 +359,9 @@ http://200.59.191.177:8000/play/a0kw
 #EXTINF:0,TCM
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a03h
+#EXTINF:0,TL+
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,TNT
 #EXTGRP:CINE SERIES
 http://181.119.177.253:8000/play/a01t
@@ -344,6 +374,9 @@ http://181.119.177.253:8000/play/a01m
 #EXTINF:0,TomYJerry 1940 
 #EXTGRP:CINE SERIES
 https://hls.chiletvapp.com/tomyjerry/stream.m3u8
+#EXTINF:0,TVE Star HD
+#EXTGRP:CINE SERIES
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:0,UNIVERSAL
 #EXTGRP:CINE SERIES
 http://181.78.14.26:4000/play/a03f
@@ -380,6 +413,9 @@ http://181.78.14.26:4000/play/a03d
 #EXTINF:0,WBTV
 #EXTGRP:CINE SERIES
 http://181.78.8.199:8000/play/a0cb
+#EXTINF:0,XPTVUS
+#EXTGRP:CINE SERIES
+https://janus.xpbroadcasting.com:8443/hls/xptvUS_src.m3u8
 #EXTINF:0,BooMTELEVISION  🇨🇴
 #EXTGRP:COLOMBIA
 https://movil.ejeserver.com/live/visiondorada.m3u8
@@ -812,6 +848,9 @@ https://5eac7b031d945.streamlock.net/TVUNO/TVUNO/chunklist_w1722253492.m3u8
 #EXTINF:0,TICAVISION  🇨🇷
 #EXTGRP:COSTA RICA
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/chunklist_w151935119.m3u8
+#EXTINF:0,TICAVISION (2)
+#EXTGRP:COSTA RICA
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
 #EXTINF:0,TURRIALBADIGITALTV  🇨🇷
 #EXTGRP:COSTA RICA
 https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8
@@ -944,6 +983,9 @@ http://181.119.177.253:8000/play/a03q
 #EXTINF:0,CANAL 24 🇨🇱
 #EXTGRP:ENTRETENIMIENTO
 http://200.59.191.177:8000/play/a0ki
+#EXTINF:0,CANAL 33 MADRID
+#EXTGRP:ENTRETENIMIENTO
+https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 #EXTINF:0,CANALINFANTIL
 #EXTGRP:ENTRETENIMIENTO
 http://181.78.14.26:4000/play/a048
@@ -1142,6 +1184,9 @@ https://video07.logicahost.com.br/oldieshits/oldieshits/chunklist_w1614762892.m3
 #EXTINF:0,OldiesHitsESP 🇨🇷
 #EXTGRP:MUSICA
 https://video03.logicahost.com.br/oldieshits_esp/oldieshits_esp/chunklist_w1788184156.m3u8
+#EXTINF:0,PARRANDAVALLENATA
+#EXTGRP:MUSICA
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 #EXTINF:0,RecuerdosRetroRadio
 #EXTGRP:MUSICA
 https://panel.tvstream.cl:1936/8034/8034/chunklist_w86872596.m3u8?ChileTv
@@ -1157,6 +1202,9 @@ http://200.59.191.177:8000/play/a0k3
 #EXTINF:0,StingrayMusic
 #EXTGRP:MUSICA
 https://lotus.stingray.com/manifest/ose-128ads-montreal/webapp/master.m3u8
+#EXTINF:0,SUPERMUSICA
+#EXTGRP:MUSICA
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 #EXTINF:0,TELEHIT
 #EXTGRP:MUSICA
 http://181.78.8.199:8000/play/a0g7
@@ -1277,51 +1325,3 @@ http://181.78.14.26:4000/play/a01g
 #EXTINF:0,VTV.COM.VE 🇻🇪
 #EXTGRP:VENEZUELA
 http://181.78.8.199:8000/play/a0cp
-#EXTINF:0,TVE Star HD
-#EXTGRP:CINE SERIES
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:0,SUPERMUSICA
-#EXTGRP:MUSICA
-https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:0,PARRANDAVALLENATA
-#EXTGRP:MUSICA
-https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
-#EXTINF:0,MyTimeMovieNetwork(Spain)
-#EXTGRP:CINE SERIES
-https://appletree-mytimespain-rakuten.amagi.tv/480p/index.m3u8
-#EXTINF:0,AMCenEspanol
-#EXTGRP:CINE SERIES
-https://amc-amcespanol-1-us.vizio.wurl.tv/4300.m3u8
-#EXTINF:0,CINDIETV
-#EXTGRP:CINE SERIES
-https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099958.m3u8
-#EXTINF:0,HBOXTREME
-#EXTGRP:CINE SERIES
-https://cdnbarinas.tvzamora.com/hboxtreme/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0,CINEMAX
-#EXTGRP:CINE SERIES
-https://cdnbarinas.tvzamora.com/cinemax/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0,PopcornCentral
-#EXTGRP:CINE SERIES
-https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc_1080.m3u8
-#EXTINF:0,TL+
-#EXTGRP:CINE SERIES
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0,XPTVUS
-#EXTGRP:CINE SERIES
-https://janus.xpbroadcasting.com:8443/hls/xptvUS_src.m3u8
-#EXTINF:0,BOMCINE
-#EXTGRP:CINE SERIES
-https://squirrel.cdn.plenitas.pro/bomcine/hls/index.m3u8
-#EXTINF:0,SQUIRREL
-#EXTGRP:CINE SERIES
-https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
-#EXTINF:0,SQUIRREL2
-#EXTGRP:CINE SERIES
-https://squirrel.cdn.plenitas.pro/squirreldos/hls/index.m3u8
-#EXTINF:0,TICAVISION (2)
-#EXTGRP:COSTA RICA
-https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
-#EXTINF:0,33MADRID
-#EXTGRP:ENTRETENIMIENTO
-https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
