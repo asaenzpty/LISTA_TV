@@ -545,67 +545,67 @@ http://181.78.8.199:8000/play/a0hz
 #EXTINF:0,ZOOMTV  🇨🇴
 #EXTGRP:COLOMBIA
 http://190.60.59.67:8000/play/a0iz
-#EXTINF:0,01 HD  🇨🇷
+#EXTINF:0,01HD  🇨🇷
 #EXTGRP:COSTA RICA
 https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
-#EXTINF:0,02 REPRETEL  2  🇨🇷
+#EXTINF:0,02REPRETEL  2  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a04x
-#EXTINF:0,03 BESTCLASICOSTV  🇨🇷
+#EXTINF:0,03BESTCLASICOSTV  🇨🇷
 #EXTGRP:COSTA RICA
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
-#EXTINF:0,04 REPRETEL 4  🇨🇷
+#EXTINF:0,04REPRETEL 4  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a02p
-#EXTINF:0,05 SuperCable  🇨🇷
+#EXTINF:0,05SuperCable  🇨🇷
 #EXTGRP:COSTA RICA
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
-#EXTINF:0,06 Repretel 6  🇨🇷
+#EXTINF:0,06Repretel 6  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a02o
-#EXTINF:0,07 TELETICA 7  🇨🇷
+#EXTINF:0,07TELETICA 7  🇨🇷
 #EXTGRP:COSTA RICA
 http://45.163.139.42:8000/play/a02k
-#EXTINF:0,08 MULTIMEDIOS 8  🇨🇷
+#EXTINF:0,08MULTIMEDIOS 8  🇨🇷
 #EXTGRP:COSTA RICA
 https://5f1af61612fb5.streamlock.net/genteopa/smil:genteopa.smil/chunklist_w595376251_b3628000.m3u8
-#EXTINF:0,09 PUNTO  9TV  🇨🇷
+#EXTINF:0,09PUNTO  9TV  🇨🇷
 #EXTGRP:COSTA RICA
 https://acceso.mediosdecostarica.com:3569/live/punto9tvlive.m3u8
-#EXTINF:0,10 10CR  🇨🇷
+#EXTINF:0,1010CR  🇨🇷
 #EXTGRP:COSTA RICA
 https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
-#EXTINF:0,11 REPRETEL 11  🇨🇷
+#EXTINF:0,11REPRETEL 11  🇨🇷
 #EXTGRP:COSTA RICA
 http://190.61.101.11:7050/play/a07n
-#EXTINF:0,12 COLOSAL  🇨🇷
+#EXTINF:0,12COLOSAL  🇨🇷
 #EXTGRP:COSTA RICA
 http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/chunklist_w2104890955.m3u8
-#EXTINF:0,13 SINART 13  🇨🇷
+#EXTINF:0,13SINART 13  🇨🇷
 #EXTGRP:COSTA RICA
 http://181.119.177.253:8000/play/a00o
-#EXTINF:0,14 HDTVN  🇨🇷
+#EXTINF:0,14HDTVN  🇨🇷
 #EXTGRP:COSTA RICA
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/chunklist_w853617232.m3u8
-#EXTINF:0,15 UCR 15  🇨🇷
+#EXTINF:0,15UCR 15  🇨🇷
 #EXTGRP:COSTA RICA
 http://163.178.170.127:1935/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
-#EXTINF:0,16 DISTRITOCOMEDIA  🇨🇷
+#EXTINF:0,16DISTRITOCOMEDIA  🇨🇷
 #EXTGRP:COSTA RICA
 http://181.119.177.253:8000/play/a0dv
-#EXTINF:0,17 Nosara  🇨🇷
+#EXTINF:0,17Nosara  🇨🇷
 #EXTGRP:COSTA RICA
 https://nosaravdo.online:3707/stream/play.m3u8
-#EXTINF:0,31 ZURQUITV  🇨🇷
+#EXTINF:0,31ZURQUITV  🇨🇷
 #EXTGRP:COSTA RICA
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 #EXTINF:0,360Rftvcr  🇨🇷
 #EXTGRP:COSTA RICA
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
-#EXTINF:0,36 LIMONTV  🇨🇷
+#EXTINF:0,36LIMONTV  🇨🇷
 #EXTGRP:COSTA RICA
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
-#EXTINF:0,38 OPA  🇨🇷
+#EXTINF:0,38OPA  🇨🇷
 #EXTGRP:COSTA RICA
 https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/chunklist_w1069700166.m3u8
 #EXTINF:0,88  🇨🇷
@@ -1199,61 +1199,61 @@ http://190.60.59.67:8000/play/a0ht
 #EXTINF:0,RT
 #EXTGRP:NOTICIAS
 http://45.5.117.57:8999/play/a0g2
-#EXTINF:0, 21 NEXTV 🇵🇦
+#EXTINF:0, 21NEXTV 🇵🇦
 #EXTGRP:PANAMA
 https://movil.ejeserver.com/live/nextv.m3u8
-#EXTINF:0, 23 Mas 23tv 15
+#EXTINF:0, 23Mas 23tv 15
 #EXTGRP:PANAMA
 https://movil.ejeserver.com/live/mas23tv.m3u8
-#EXTINF:0,01 HISPANIATV 🇵🇦
+#EXTINF:0,01HISPANIATV 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a005
-#EXTINF:0,02 TVN 🇵🇦
+#EXTINF:0,02TVN 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a00k
-#EXTINF:0,03 Itsmo 🇵🇦
+#EXTINF:0,03Itsmo 🇵🇦
 #EXTGRP:PANAMA
 https://media.streambrothers.com:1936/8052/8052/chunklist_w1033338167.m3u8
-#EXTINF:0,04 RPC 🇵🇦
+#EXTINF:0,04RPC 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a003
-#EXTINF:0,05 DREIKOTV 🇵🇦
+#EXTINF:0,05DREIKOTV 🇵🇦
 #EXTGRP:PANAMA
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
-#EXTINF:0,06 BTV 🇵🇦
+#EXTINF:0,06BTV 🇵🇦
 #EXTGRP:PANAMA
 https://stream.ontvmx.com/ontv/Sfn3zLdqgM4b17T05C/playlist.m3u8
-#EXTINF:0,07 OYE 🇵🇦
+#EXTINF:0,07OYE 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a004
-#EXTINF:0,08 PINDINTV 🇵🇦
+#EXTINF:0,08PINDINTV 🇵🇦
 #EXTGRP:PANAMA
 https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8
-#EXTINF:0,09 Tvmax  🇵🇦
+#EXTINF:0,09Tvmax  🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a00i
-#EXTINF:0,10 SúperQPanamá 🇵🇦
+#EXTINF:0,10SúperQPanamá 🇵🇦
 #EXTGRP:PANAMA
 https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8
-#EXTINF:0,11 Planet 100 9FM 🇵🇦
+#EXTINF:0,11Planet 100 9FM 🇵🇦
 #EXTGRP:PANAMA
 https://streamlov.alsolnet.com/planet1009fm/live/chunklist_w766570159.m3u8
-#EXTINF:0,12 RadioAncon 🇵🇦
+#EXTINF:0,12RadioAncon 🇵🇦
 #EXTGRP:PANAMA
 https://www.streaming507.net:19360/anconvideo/anconvideo.m3u8
-#EXTINF:0,13 TELEMETRO (1) 🇵🇦
+#EXTINF:0,13TELEMETRO (1) 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a001/index.m3u8
-#EXTINF:0,14 FabulosaStereo 🇵🇦
+#EXTINF:0,14FabulosaStereo 🇵🇦
 #EXTGRP:PANAMA
 https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8
-#EXTINF:0,15 TELEMETRO (2) 🇵🇦
+#EXTINF:0,15TELEMETRO (2) 🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a001
-#EXTINF:0,16 RadioHogar 🇵🇦
+#EXTINF:0,16RadioHogar 🇵🇦
 #EXTGRP:PANAMA
 https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8
-#EXTINF:0,17 RPC (2)  🇵🇦
+#EXTINF:0,17RPC (2)  🇵🇦
 #EXTGRP:PANAMA
 http://181.78.121.15:8000/play/a00j
 #EXTINF:0,DEP 🇻🇪
@@ -1277,3 +1277,51 @@ http://181.78.14.26:4000/play/a01g
 #EXTINF:0,VTV.COM.VE 🇻🇪
 #EXTGRP:VENEZUELA
 http://181.78.8.199:8000/play/a0cp
+#EXTINF:0,TVE Star HD
+#EXTGRP:CINE SERIES
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:0,SUPERMUSICA
+#EXTGRP:MUSICA
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:0,PARRANDAVALLENATA
+#EXTGRP:MUSICA
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:0,MyTimeMovieNetwork(Spain)
+#EXTGRP:CINE SERIES
+https://appletree-mytimespain-rakuten.amagi.tv/480p/index.m3u8
+#EXTINF:0,AMCenEspanol
+#EXTGRP:CINE SERIES
+https://amc-amcespanol-1-us.vizio.wurl.tv/4300.m3u8
+#EXTINF:0,CINDIETV
+#EXTGRP:CINE SERIES
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099958.m3u8
+#EXTINF:0,HBOXTREME
+#EXTGRP:CINE SERIES
+https://cdnbarinas.tvzamora.com/hboxtreme/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,CINEMAX
+#EXTGRP:CINE SERIES
+https://cdnbarinas.tvzamora.com/cinemax/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,PopcornCentral
+#EXTGRP:CINE SERIES
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc_1080.m3u8
+#EXTINF:0,TL+
+#EXTGRP:CINE SERIES
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0,XPTVUS
+#EXTGRP:CINE SERIES
+https://janus.xpbroadcasting.com:8443/hls/xptvUS_src.m3u8
+#EXTINF:0,BOMCINE
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/bomcine/hls/index.m3u8
+#EXTINF:0,SQUIRREL
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:0,SQUIRREL2
+#EXTGRP:CINE SERIES
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/index.m3u8
+#EXTINF:0,TICAVISION (2)
+#EXTGRP:COSTA RICA
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
+#EXTINF:0,33MADRID
+#EXTGRP:ENTRETENIMIENTO
+https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
